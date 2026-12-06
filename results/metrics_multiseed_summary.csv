@@ -1,0 +1,12 @@
+,,ECE,ECE,Brier,Brier
+,,mean,std,mean,std
+Model,Method,,,,
+Logistic Regression,Isotonic,0.0327,0.0075,0.1639,0.0424
+Logistic Regression,Platt,0.0407,0.0112,0.1639,0.0425
+Logistic Regression,Uncalibrated,0.0399,0.0126,0.1638,0.0425
+Naive Bayes,Isotonic,0.0287,0.0054,0.1558,0.0232
+Naive Bayes,Platt,0.0446,0.015,0.1584,0.0227
+Naive Bayes,Uncalibrated,0.0967,0.0313,0.166,0.0239
+Random Forest,Isotonic,0.0233,0.0091,0.0862,0.0151
+Random Forest,Platt,0.0204,0.0066,0.0853,0.015
+Random Forest,Uncalibrated,0.0655,0.0147,0.0915,0.015

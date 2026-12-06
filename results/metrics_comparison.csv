@@ -1,0 +1,10 @@
+Model,Method,ECE,Brier,LogLoss
+Logistic Regression,Uncalibrated,0.0419,0.1795,0.5423
+Logistic Regression,Platt (sigmoid),0.039,0.1798,0.5425
+Logistic Regression,Isotonic,0.0357,0.1777,0.5489
+Random Forest,Uncalibrated,0.0695,0.0891,0.3114
+Random Forest,Platt (sigmoid),0.0273,0.0827,0.2862
+Random Forest,Isotonic,0.0244,0.0829,0.2862
+Naive Bayes,Uncalibrated,0.0934,0.1736,0.5903
+Naive Bayes,Platt (sigmoid),0.0287,0.1668,0.508
+Naive Bayes,Isotonic,0.0384,0.1655,0.5082
